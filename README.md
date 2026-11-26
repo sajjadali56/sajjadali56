@@ -1,82 +1,57 @@
-<div id="header" align="center">
-  <h1>👋 Hey There, I'm Sajjad Ali!</h1>
-  <p> 🎯 Full Stack Developer | 🔎 Problem Solver</p>
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,100:162B47&height=160&section=header&text=Sajjad%20Ali&fontColor=FFFFFF&fontSize=46&fontAlignY=36&desc=Work%20account%20%C2%B7%20Senior%20Software%20Engineer%20%40%20Badri%20Solutions&descAlignY=60&descSize=16" alt="Sajjad Ali, work account" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=B8913F&center=true&vCenter=true&width=620&lines=Turning+actuarial+models+into+dependable+software;Flask+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Pandas;Desktop+and+web+tools+for+large+datasets" alt="Typing animation: turning actuarial models into dependable software" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/SajjadAli54"><img src="https://img.shields.io/badge/Main_profile-SajjadAli54-1F3A5F?style=for-the-badge&logo=github&logoColor=white" alt="Main GitHub profile" /></a>
+  <a href="https://imsajjadali.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-imsajjadali.vercel.app-1F3A5F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sajjadali54/"><img src="https://img.shields.io/badge/LinkedIn-sajjadali54-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
 ---
 
-## 🌟 About Me
+### 🏢 What I do here
 
-### 🏢 **Current Role**
+This is the account I use for my day-to-day engineering work as a **Senior Software Engineer at Badri Solutions**, Karachi. Most of these repositories are private client software, so you won't see much code here. For my public projects, writing, and full profile, see **[@SajjadAli54](https://github.com/SajjadAli54)**.
 
-- **Software Developer @ Badri Management Consultancy, Karachi (Nov 2024 - Present)**
-  - 📱 Developing Desktop App using PyQt5, PyQt6, and PySide6.
-  - 💡 Implementing IFRS 17 Insurance Models in Python.
-  - 📊 Creating Dashboards using Plotly and Apexcharts.
+On the job, actuaries bring the requirements and formulas; I turn them into complete solutions:
 
-### 💻 **Previous Experience**
+- ⚙️ **Calculation engines** for IFRS 17 cashflows and IAS 19 gratuity valuations
+- 🧮 **Validation and reconciliation tools** that compare Excel and CSV files of up to a million rows
+- 📈 **Analytics platforms** for insurance benchmarking and medical claims auditing
+- 🖥️ **Desktop delivery** of web and Python tools for offline use
 
-- **MERN Stack Developer @ Solspro, Karachi (Jul 2024 - Oct 2024)**
-
-  - 🌐 Developed web & mobile apps with smooth stack transitions.
-  - 🔐 Implemented secure REST APIs.
-
-- **Master Exchange Project @ NTNU, Norway (Aug 2023 - Feb 2024)**
-  - 🤖 Advanced ML research on diffusion models, transformers, and FER.
-
-### 🎓 **Education**
-
-- **Sukkur IBA University (Batch 2019-2023)**
-  - 🏅 **Silver Medalist** | Second Highest CGPA.
-  - 💼 Awarded multiple scholarships, including **NORPART CONNECT** Scholarship.
+Read the confidential-safe write-ups on my **[portfolio](https://imsajjadali.vercel.app/projects)**.
 
 ---
 
-## 🛠️ My Tech Stack
+### 🧰 Day-to-day stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,java,cpp,dart,kotlin,react,express,nextjs,django,flask,nodejs,fastapi,mongodb,postgresql,sqlite,bootstrap,tailwind,androidstudio,flutter,vscode,linux&perline=8" alt="Tech Stack">
-  
-## 🛠️
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,fastapi,nodejs,react,nextjs,ts,postgres,docker,githubactions&perline=10" alt="Python, Flask, FastAPI, Node.js, React, Next.js, TypeScript, PostgreSQL, Docker, GitHub Actions" />
+</p>
 
-| **Category**              | **Technologies**                                                                     |
-| ------------------------- | ------------------------------------------------------------------------------------ |
-| **Programming Languages** | Python, JavaScript, Java, C#, Dart, Kotlin, C++                                |
-| **Web Frontend**          | React, Next.js, SolidJS, jQuery, Bootstrap, DaisyUI, Radix UI, Chakra UI, Tailwind            |
-| **Web Backend**           | Node.js, Express, Django, FastAPI                           |
-| **Desktop Development**   | PySide, C#, Java Swing                                      |
-| **Data Science**          | Pandas, Polars, NumPy, Matplotlib, Seaborn, Scikit-learn, Tensorflow, PyTorch, Keras, OpenCV |
-| **Mobile Development**    | Android Studio, Flutter, React Native                                                |
-| **Databases**             | MongoDB, MySQL, SQLite                              |
-| **ORM/ODM**               | Prisma, SqlAlchemy, Entity Framework, Mongoose                                       |
-| **Hosting**               | Firebase, GitHub Pages, Heroku, Netlify, Vercel                                      |
-| **IDEs/Editors**          | VS Code, IntelliJ IDEA, Jupyter Notebook, Android Studio, Vim, Visual Studio         |
-
-</div>
+<p align="center"><sub>Plus Pandas, NumPy, DuckDB, openpyxl, HTMX, PySide, PyInstaller, PyWebview, and Electron.</sub></p>
 
 ---
 
-## ✍️ Blog Posts
+### 📊 Activity
 
-<!-- BLOG-POST-LIST:START -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SajjadAli56&hide_border=true&background=0D1117&ring=D6B56E&fire=D6B56E&currStreakNum=E7ECF2&sideNums=8DB2E0&currStreakLabel=8DB2E0&sideLabels=C9D3DF&dates=96A3B4" />
+    <img src="https://streak-stats.demolab.com?user=SajjadAli56&hide_border=true&background=FFFFFF&ring=8C6B2C&fire=8C6B2C&currStreakNum=14202E&sideNums=1F3A5F&currStreakLabel=1F3A5F&sideLabels=334255&dates=5D6B7C" alt="GitHub streak" />
+  </picture>
+</p>
 
-- [State Pattern | Design Patterns](https://dev.to/sajjadali/state-pattern-design-patterns-4h5i)
-- [Memento Design Pattern](https://dev.to/sajjadali/memento-design-pattern-4b64)
-- [Palindromes in C++](https://dev.to/sajjadali/palindrome-in-c-4po5)
-- [MVVM Architecture in Android development](https://dev.to/sajjadali/mvvm-architecture-in-android-development-5eio)
-<!-- BLOG-POST-LIST:END -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SajjadAli56&hide_border=true&bg_color=0D1117&color=C9D3DF&line=D6B56E&point=8DB2E0&area=true&area_color=1F3A5F&title_color=8DB2E0" alt="Contribution activity graph" width="100%" />
+</p>
 
----
-
-## 🌏 Let's Connect
-
-<div align="center">
-  <p>Feel free to reach out and connect on my socials!</p>
-<div id="badges">
-  <a href="https://www.linkedin.com/in/sajjad-ali-b428b6198"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.youtube.com/channel/UCXfYIIBvk2e4H60BdKoznRA"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white"/></a>
-  <a href="https://www.kaggle.com/sajjadali786"><img src="https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
-  <a href="https://dev.to/sajjadali54"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white"/></a>
-</div>
-  <img src="https://media.giphy.com/media/l3q2K5jinAlChoCLS/giphy.gif" width="60"/>
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:162B47,100:1F3A5F&height=100&section=footer" alt="" width="100%" />
+</p>
